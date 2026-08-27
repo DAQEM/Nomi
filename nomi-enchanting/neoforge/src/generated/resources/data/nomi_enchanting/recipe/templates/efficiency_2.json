@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:efficiency": 1
+        }
+      },
+      "fabric:type": "knot:components"
+    },
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    " S ",
+    "GPG",
+    " S "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:efficiency": 2
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

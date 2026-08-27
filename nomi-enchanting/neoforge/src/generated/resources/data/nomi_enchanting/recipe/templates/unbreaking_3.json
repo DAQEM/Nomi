@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "minecraft:crying_obsidian",
+    "D": "minecraft:diamond_block",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:unbreaking": 2
+        }
+      },
+      "fabric:type": "knot:components"
+    }
+  },
+  "pattern": [
+    " C ",
+    "DPD",
+    " C "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:unbreaking": 3
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

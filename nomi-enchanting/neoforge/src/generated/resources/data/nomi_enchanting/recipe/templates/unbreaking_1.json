@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "nomi_enchanting:enduring_core",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    " S ",
+    "ICI",
+    " S "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:unbreaking": 1
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

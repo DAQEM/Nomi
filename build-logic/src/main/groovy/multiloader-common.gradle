@@ -3,6 +3,9 @@ plugins {
     id 'maven-publish'
 }
 
+version = project.parent.version
+group = project.parent.group
+
 base {
     archivesName = "${mod_id}-${project.name}-${minecraft_version}"
 }

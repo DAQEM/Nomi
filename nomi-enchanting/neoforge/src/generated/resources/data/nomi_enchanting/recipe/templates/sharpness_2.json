@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "I": "minecraft:iron_ingot",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:sharpness": 1
+        }
+      },
+      "fabric:type": "knot:components"
+    }
+  },
+  "pattern": [
+    " B ",
+    "IPI",
+    " B "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 2
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

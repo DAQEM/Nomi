@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "N": "minecraft:netherite_scrap",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:protection": 4
+        }
+      },
+      "fabric:type": "knot:components"
+    },
+    "S": "minecraft:shulker_shell"
+  },
+  "pattern": [
+    " S ",
+    "NPN",
+    " S "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:protection": 5
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

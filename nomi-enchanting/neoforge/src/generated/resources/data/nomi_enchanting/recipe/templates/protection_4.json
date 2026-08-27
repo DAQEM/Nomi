@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "minecraft:phantom_membrane",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:protection": 3
+        }
+      },
+      "fabric:type": "knot:components"
+    }
+  },
+  "pattern": [
+    " M ",
+    "DPD",
+    " M "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:protection": 4
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

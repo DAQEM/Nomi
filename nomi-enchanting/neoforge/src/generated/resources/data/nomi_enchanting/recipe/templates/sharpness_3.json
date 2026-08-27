@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": "minecraft:magma_cream",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:sharpness": 2
+        }
+      },
+      "fabric:type": "knot:components"
+    },
+    "Q": "minecraft:quartz_block"
+  },
+  "pattern": [
+    " M ",
+    "QPQ",
+    " M "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 3
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sharpness_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "nomi_enchanting:enchantment_template"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "nomi_enchanting:templates/sharpness_2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sharpness_1"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "nomi_enchanting:templates/sharpness_2"
+    ]
+  }
+}

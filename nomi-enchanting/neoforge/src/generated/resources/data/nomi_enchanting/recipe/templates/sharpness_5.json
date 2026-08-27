@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "N": "minecraft:netherite_scrap",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:sharpness": 4
+        }
+      },
+      "fabric:type": "knot:components"
+    },
+    "W": "minecraft:wither_rose"
+  },
+  "pattern": [
+    " W ",
+    "NPN",
+    " W "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 5
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

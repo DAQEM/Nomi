@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "H": "minecraft:honeycomb",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:efficiency": 3
+        }
+      },
+      "fabric:type": "knot:components"
+    }
+  },
+  "pattern": [
+    " D ",
+    "HPH",
+    " D "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:efficiency": 4
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "nomi_enchanting:bladed_core",
+    "F": "minecraft:flint"
+  },
+  "pattern": [
+    " F ",
+    "FCF",
+    " F "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 1
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

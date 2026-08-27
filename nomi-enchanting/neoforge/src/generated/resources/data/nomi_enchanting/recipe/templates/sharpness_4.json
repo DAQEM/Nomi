@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "O": "minecraft:obsidian",
+    "P": {
+      "neoforge:ingredient_type": "knot:components",
+      "base": "nomi_enchanting:enchantment_template",
+      "components": {
+        "minecraft:stored_enchantments": {
+          "minecraft:sharpness": 3
+        }
+      },
+      "fabric:type": "knot:components"
+    }
+  },
+  "pattern": [
+    " O ",
+    "DPD",
+    " O "
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sharpness": 4
+      }
+    },
+    "id": "nomi_enchanting:enchantment_template"
+  }
+}

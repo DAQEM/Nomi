@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_kinetic_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": "nomi_enchanting:kinetic_core"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "nomi_enchanting:templates/efficiency_1"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_kinetic_core"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "nomi_enchanting:templates/efficiency_1"
+    ]
+  }
+}
