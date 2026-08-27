@@ -11,15 +11,17 @@ configurations {
     }
 }
 
+def commonProject = project(":${project.parent.name}:common")
+
 dependencies {
-    compileOnly(project(":${mod_id}:common")) {
+    compileOnly(commonProject) {
         def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
         attributes {
             attribute(loaderAttribute, 'common')
         }
     }
-    commonJava(project(path: ":${mod_id}:common", configuration: 'commonJava'))
-    commonResources(project(path: ":${mod_id}:common", configuration: 'commonResources'))
+    commonJava(project(path: commonProject.path, configuration: 'commonJava'))
+    commonResources(project(path: commonProject.path, configuration: 'commonResources'))
 }
 
 tasks.named('compileJava', JavaCompile) {
@@ -28,7 +30,7 @@ tasks.named('compileJava', JavaCompile) {
 }
 
 sourceSets.main.resources {
-    srcDir project(":${mod_id}:common").file("src/main/resources")
+    srcDir commonProject.file("src/main/resources")
 }
 
 tasks.named('sourcesJar', Jar) {

@@ -28,12 +28,12 @@
     "knot": ">=${knot_version}",
     "uilib": ">=${uilib_version}",
     "yamlconfig": ">=${yamlconfig_version}",
-    "nomi-culinary": ">=${nomi_culinary_version}",
-    "nomi-enchanting": ">=${nomi_enchanting_version}",
-    "nomi-farming": ">=${nomi_farming_version}",
-    "nomi-fishing": ">=${nomi_fishing_version}",
-    "nomi-foes": ">=${nomi_foes_version}",
-    "nomi-processing": ">=${nomi_processing_version}",
-    "nomi-villagers": ">=${nomi_villagers_version}"
+    "nomi_culinary": ">=${nomi_culinary_version}",
+    "nomi_enchanting": ">=${nomi_enchanting_version}",
+    "nomi_farming": ">=${nomi_farming_version}",
+    "nomi_fishing": ">=${nomi_fishing_version}",
+    "nomi_foes": ">=${nomi_foes_version}",
+    "nomi_processing": ">=${nomi_processing_version}",
+    "nomi_villagers": ">=${nomi_villagers_version}"
   }
 }

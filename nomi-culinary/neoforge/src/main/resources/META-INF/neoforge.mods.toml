@@ -48,14 +48,14 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-farming"
+modId = "nomi_farming"
 type = "required"
 versionRange = "[${nomi_farming_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-fishing"
+modId = "nomi_fishing"
 type = "required"
 versionRange = "[${nomi_fishing_version},)"
 ordering = "AFTER"

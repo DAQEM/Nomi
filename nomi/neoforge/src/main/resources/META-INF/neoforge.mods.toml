@@ -48,49 +48,49 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-culinary"
+modId = "nomi_culinary"
 type = "required"
 versionRange = "[${nomi_culinary_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-enchanting"
+modId = "nomi_enchanting"
 type = "required"
 versionRange = "[${nomi_enchanting_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-farming"
+modId = "nomi_farming"
 type = "required"
 versionRange = "[${nomi_farming_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-fishing"
+modId = "nomi_fishing"
 type = "required"
 versionRange = "[${nomi_fishing_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-foes"
+modId = "nomi_foes"
 type = "required"
 versionRange = "[${nomi_foes_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-processing"
+modId = "nomi_processing"
 type = "required"
 versionRange = "[${nomi_processing_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
-modId = "nomi-villagers"
+modId = "nomi_villagers"
 type = "required"
 versionRange = "[${nomi_villagers_version},)"
 ordering = "AFTER"
