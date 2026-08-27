@@ -27,6 +27,10 @@ repositories {
         name = 'DAQEM'
         url = 'https://maven.daqem.com/releases'
     }
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
+    }
 }
 
 tasks.withType(Jar).configureEach {

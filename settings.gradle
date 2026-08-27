@@ -31,4 +31,4 @@ includeBuild('build-logic')
     include(":${mod}:neoforge")
 }
 
-rootProject.name = 'Nomi 26.2'
+rootProject.name = 'Nomi'

@@ -27,14 +27,11 @@ tasks.named('compileJava', JavaCompile) {
     source(configurations.commonJava)
 }
 
-processResources {
-    dependsOn(configurations.commonResources)
-    from(configurations.commonResources)
+sourceSets.main.resources {
+    srcDir project(":${mod_id}:common").file("src/main/resources")
 }
 
 tasks.named('sourcesJar', Jar) {
     dependsOn(configurations.commonJava)
     from(configurations.commonJava)
-    dependsOn(configurations.commonResources)
-    from(configurations.commonResources)
 }

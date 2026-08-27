@@ -4,8 +4,17 @@
   "package": "com.daqem.nomi_enchanting.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": [
+    "ContextualBarMixin",
+    "ExperienceBarMixin",
+    "HudMixin",
+    "LocalPlayerMixin"
   ],
   "mixins": [
+    "BlockMixin",
+    "ExperienceOrbMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "ServerPlayerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

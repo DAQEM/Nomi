@@ -7,5 +7,6 @@ import net.neoforged.fml.common.Mod;
 public class NomiEnchantingNeoForge {
 
     public NomiEnchantingNeoForge() {
+        NomiEnchanting.init();
     }
 }
