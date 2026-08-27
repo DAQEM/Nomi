@@ -27,6 +27,8 @@
     "minecraft": ">=${minecraft_version}",
     "knot": ">=${knot_version}",
     "uilib": ">=${uilib_version}",
-    "yamlconfig": ">=${yamlconfig_version}"
+    "yamlconfig": ">=${yamlconfig_version}",
+    "nomi-farming": ">=${nomi_farming_version}",
+    "nomi-fishing": ">=${nomi_fishing_version}"
   }
 }

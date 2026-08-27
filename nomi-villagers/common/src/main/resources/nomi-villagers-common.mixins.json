@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.daqem.nomi.mixin",
+  "package": "com.daqem.nomi_villagers.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": [
   ],

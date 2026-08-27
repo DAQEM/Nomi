@@ -15,7 +15,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.daqem.nomi_enchanting.fabric.NomiEnchantingFabric"
+      "com.daqem.nomi.fabric.NomiFabric"
     ]
   },
   "mixins": [
@@ -27,6 +27,13 @@
     "minecraft": ">=${minecraft_version}",
     "knot": ">=${knot_version}",
     "uilib": ">=${uilib_version}",
-    "yamlconfig": ">=${yamlconfig_version}"
+    "yamlconfig": ">=${yamlconfig_version}",
+    "nomi-culinary": ">=${nomi_culinary_version}",
+    "nomi-enchanting": ">=${nomi_enchanting_version}",
+    "nomi-farming": ">=${nomi_farming_version}",
+    "nomi-fishing": ">=${nomi_fishing_version}",
+    "nomi-foes": ">=${nomi_foes_version}",
+    "nomi-processing": ">=${nomi_processing_version}",
+    "nomi-villagers": ">=${nomi_villagers_version}"
   }
 }

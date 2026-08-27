@@ -72,7 +72,7 @@ processResources {
             'nomi_culinary_version' : rootProject.project(':nomi-culinary:common').version,
             'nomi_enchanting_version' : rootProject.project(':nomi-enchanting:common').version,
             'nomi_farming_version' : rootProject.project(':nomi-farming:common').version,
-            'nomi_fishing_version' : rootProject.project(':nomi-fising:common').version,
+            'nomi_fishing_version' : rootProject.project(':nomi-fishing:common').version,
             'nomi_foes_version' : rootProject.project(':nomi-foes:common').version,
             'nomi_processing_version' : rootProject.project(':nomi-processing:common').version,
             'nomi_villagers_version' : rootProject.project(':nomi-villagers:common').version

@@ -47,5 +47,19 @@ versionRange = "[${yamlconfig_version},)"
 ordering = "AFTER"
 side = "BOTH"
 
+[[dependencies."${mod_id}"]]
+modId = "nomi-farming"
+type = "required"
+versionRange = "[${nomi_farming_version},)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "nomi-fishing"
+type = "required"
+versionRange = "[${nomi_fishing_version},)"
+ordering = "AFTER"
+side = "BOTH"
+
 [[mixins]]
 config = "nomi-culinary-common.mixins.json"
