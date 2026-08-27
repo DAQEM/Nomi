@@ -1,49 +1,13 @@
 plugins {
-    id 'multiloader-loader'
-    id 'net.fabricmc.fabric-loom'
+    id 'multiloader-fabric-module'
 }
+
 dependencies {
-    minecraft("com.mojang:minecraft:${minecraft_version}")
-    implementation("net.fabricmc:fabric-loader:${fabric_loader_version}")
-    implementation("net.fabricmc.fabric-api:fabric-api:${fabric_version}")
-}
-
-loom {
-    def aw = project(":${mod_id}:common").file("src/main/resources/${mod_id}.accesswidener")
-    if (aw.exists()) {
-        accessWidenerPath.set(aw)
-    }
-    runs {
-        client {
-            client()
-            setConfigName('Fabric Client')
-            ideConfigGenerated(true)
-            runDir('runs/client')
-        }
-        server {
-            server()
-            setConfigName('Fabric Server')
-            ideConfigGenerated(true)
-            runDir('runs/server')
-        }
-    }
-}
-
-// Implement mcgradleconventions loader attribute
-def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
-['apiElements', 'runtimeElements', 'sourcesElements', 'includeInternal', 'modCompileClasspath'].each { variant ->
-    configurations.named(variant) {
-        attributes {
-            attribute(loaderAttribute, 'fabric')
-        }
-    }
-}
-sourceSets.configureEach {
-    [it.compileClasspathConfigurationName, it.runtimeClasspathConfigurationName].each { variant->
-        configurations.named(variant) {
-            attributes {
-                attribute(loaderAttribute, 'fabric')
-            }
-        }
-    }
+    implementation project(':nomi-culinary:fabric')
+    implementation project(':nomi-enchanting:fabric')
+    implementation project(':nomi-farming:fabric')
+    implementation project(':nomi-fishing:fabric')
+    implementation project(':nomi-foes:fabric')
+    implementation project(':nomi-processing:fabric')
+    implementation project(':nomi-villagers:fabric')
 }

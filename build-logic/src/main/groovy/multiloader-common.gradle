@@ -51,18 +51,31 @@ jar {
 
 processResources {
     var expandProps = [
-            'version'                      : version,
-            'group'                        : project.group,
-            'minecraft_version'            : minecraft_version,
-            'mod_name'                     : mod_name,
-            'mod_author'                   : mod_author,
-            'mod_id'                       : mod_id,
-            'mod_license'                  : mod_license,
-            'mod_description'              : mod_description,
-            'fabric_version'               : fabric_version,
-            'fabric_loader_version'        : fabric_loader_version,
-            'neoforge_version'             : neoforge_version,
-            'java_version'                 : java_version
+            'version'              : version,
+            'group'                : project.group,
+            'minecraft_version'    : minecraft_version,
+            'mod_name'             : mod_name,
+            'mod_author'           : mod_author,
+            'mod_id'               : mod_id,
+            'mod_license'          : mod_license,
+            'mod_description'      : mod_description,
+            'mod_website'          : mod_website,
+            'mod_repository'       : mod_repository,
+            'fabric_version'       : fabric_version,
+            'fabric_loader_version': fabric_loader_version,
+            'neoforge_version'     : neoforge_version,
+            'java_version'         : java_version,
+            'knot_version'         : knot_version,
+            'uilib_version'        : uilib_version,
+            'yamlconfig_version'   : yamlconfig_version,
+            'nomi_version'         : rootProject.project(':nomi:common').version,
+            'nomi_culinary_version' : rootProject.project(':nomi-culinary:common').version,
+            'nomi_enchanting_version' : rootProject.project(':nomi-enchanting:common').version,
+            'nomi_farming_version' : rootProject.project(':nomi-farming:common').version,
+            'nomi_fishing_version' : rootProject.project(':nomi-fising:common').version,
+            'nomi_foes_version' : rootProject.project(':nomi-foes:common').version,
+            'nomi_processing_version' : rootProject.project(':nomi-processing:common').version,
+            'nomi_villagers_version' : rootProject.project(':nomi-villagers:common').version
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

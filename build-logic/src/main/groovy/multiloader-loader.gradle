@@ -18,8 +18,8 @@ dependencies {
             attribute(loaderAttribute, 'common')
         }
     }
-    commonJava(project(path: ':${mod_id}:common', configuration: 'commonJava'))
-    commonResources(project(path: ':${mod_id}:common', configuration: 'commonResources'))
+    commonJava(project(path: ":${mod_id}:common", configuration: 'commonJava'))
+    commonResources(project(path: ":${mod_id}:common", configuration: 'commonResources'))
 }
 
 tasks.named('compileJava', JavaCompile) {
