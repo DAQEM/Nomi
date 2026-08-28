@@ -1,3 +1,7 @@
 plugins {
     id 'multiloader-common-module'
 }
+
+dependencies {
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+}
