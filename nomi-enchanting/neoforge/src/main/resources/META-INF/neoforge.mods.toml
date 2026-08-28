@@ -49,3 +49,6 @@ side = "BOTH"
 
 [[mixins]]
 config = "nomi-enchanting-common.mixins.json"
+
+[[mixins]]
+config = "nomi-enchanting-neoforge.mixins.json"

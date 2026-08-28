@@ -19,7 +19,8 @@
     ]
   },
   "mixins": [
-    "nomi-enchanting-common.mixins.json"
+    "nomi-enchanting-common.mixins.json",
+    "nomi-enchanting-fabric.mixins.json"
   ],
   "accessWidener": "nomi-enchanting.accesswidener",
   "depends": {

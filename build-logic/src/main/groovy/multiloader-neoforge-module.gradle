@@ -7,12 +7,17 @@ dependencies {
     implementation "com.daqem.knot:knot-neoforge:${project.knot_version}"
     implementation "com.daqem.uilib:uilib-neoforge:${project.uilib_version}"
     implementation "com.daqem.yamlconfig:yamlconfig-neoforge:${project.yamlconfig_version}"
+
+    runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 }
 
 neoForge {
     version = neoforge_version
+
+    def commonProject = project(":${project.parent.name}:common")
+
     // Automatically enable neoforge AccessTransformers if the file exists
-    def at = project(":${project.parent.name}:common").file('src/main/resources/META-INF/accesstransformer.cfg')
+    def at = commonProject.file('src/main/resources/META-INF/accesstransformer.cfg')
     if (at.exists()) {
         accessTransformers.from(at.absolutePath)
     }
@@ -28,8 +33,9 @@ neoForge {
         data {
             clientData()
             gameDirectory = project.mkdir('runs/data')
-            // DataGen can be run by - "./gradlew :neoforge:runData" in Terminal.
-            programArguments.addAll '--mod', project.mod_id, '--all', '--output', project.file('src/generated/resources/').getAbsolutePath(), '--existing', project.file('src/main/resources/').getAbsolutePath()
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', commonProject.file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', commonProject.file('src/main/resources/').getAbsolutePath()
         }
         server {
             server()
@@ -42,8 +48,6 @@ neoForge {
         }
     }
 }
-
-sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 // Implement mcgradleconventions loader attribute
 def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)

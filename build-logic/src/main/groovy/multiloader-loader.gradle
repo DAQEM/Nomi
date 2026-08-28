@@ -31,6 +31,7 @@ tasks.named('compileJava', JavaCompile) {
 
 sourceSets.main.resources {
     srcDir commonProject.file("src/main/resources")
+    srcDir commonProject.file("src/generated/resources")
 }
 
 tasks.named('sourcesJar', Jar) {

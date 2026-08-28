@@ -1,4 +1,4 @@
-package com.daqem.nomi_enchanting.mixin;
+package com.daqem.nomi_enchanting.fabric.mixin;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Hud;

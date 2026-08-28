@@ -6,12 +6,12 @@
   "client": [
     "ContextualBarMixin",
     "ExperienceBarMixin",
-    "HudMixin",
     "LocalPlayerMixin"
   ],
   "mixins": [
     "BlockMixin",
     "ExperienceOrbMixin",
+    "ItemCombinerMenuAccessor",
     "LivingEntityMixin",
     "PlayerMixin",
     "ServerPlayerMixin"

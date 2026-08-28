@@ -13,6 +13,7 @@ dependencies {
     implementation "com.daqem.yamlconfig:yamlconfig-fabric:${project.yamlconfig_version}"
 
     runtimeOnly "com.terraformersmc:modmenu:${modmenu_version}"
+    runtimeOnly "mezz.jei:jei-${minecraft_version}-fabric:${jei_version}"
 }
 
 loom {

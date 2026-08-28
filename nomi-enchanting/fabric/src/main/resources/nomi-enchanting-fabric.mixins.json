@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.daqem.nomi_enchanting.fabric.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HudMixin"
+  ],
+  "mixins": [
+    "AnvilMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
