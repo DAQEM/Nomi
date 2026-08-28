@@ -1,3 +1,25 @@
 {
-  "itemGroup.nomi_enchanting": "Nomi: Enchanting"
+  "itemGroup.nomi_enchanting": "Nomi: Enchanting",
+  "item.nomi_enchanting.enchantment_template": "Enchantment Template",
+  "nomi_enchanting.enchantment_template.applies_to.generic": "Enchantable Items",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_durability": "Durability Items",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_weapon": "Weapons",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_sword": "Swords",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_mining": "Mining Tools",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_mining_loot": "Mining Tools",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_armor": "Armor",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_head_armor": "Helmets",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_chest_armor": "Chestplates",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_leg_armor": "Leggings",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_foot_armor": "Boots",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_bow": "Bows",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_crossbow": "Crossbows",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_trident": "Tridents",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_fishing": "Fishing Rods",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_mace": "Maces",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_fire_aspect": "Fire Aspect Weapons",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_melee_weapon": "Melee Weapons",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_lunge": "Lunge Weapons",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_sharp_weapon": "Sharp Weapons",
+  "nomi_enchanting.enchantment_template.applies_to.enchantable_sweeping": "Sweeping Weapons"
 }
