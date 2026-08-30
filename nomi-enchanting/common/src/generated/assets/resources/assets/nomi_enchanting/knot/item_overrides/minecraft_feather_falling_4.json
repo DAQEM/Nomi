@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    {
+      "type": "knot:stored_enchantment",
+      "enchantment": "minecraft:feather_falling",
+      "max_level": 4,
+      "min_level": 4
+    }
+  ],
+  "items": [
+    "nomi_enchanting:enchantment_template"
+  ],
+  "model": "nomi_enchanting:templates/minecraft_feather_falling_4",
+  "priority": 4
+}

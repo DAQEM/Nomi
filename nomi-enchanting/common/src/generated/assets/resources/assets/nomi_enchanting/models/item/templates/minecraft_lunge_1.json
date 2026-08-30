@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nomi_enchanting:item/templates/minecraft_lunge_1"
+  }
+}

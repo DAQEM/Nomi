@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    {
+      "type": "knot:stored_enchantment",
+      "enchantment": "minecraft:swift_sneak",
+      "max_level": 3,
+      "min_level": 3
+    }
+  ],
+  "items": [
+    "nomi_enchanting:enchantment_template"
+  ],
+  "model": "nomi_enchanting:templates/minecraft_swift_sneak_3",
+  "priority": 3
+}

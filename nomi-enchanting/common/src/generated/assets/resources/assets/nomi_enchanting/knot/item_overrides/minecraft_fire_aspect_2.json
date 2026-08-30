@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    {
+      "type": "knot:stored_enchantment",
+      "enchantment": "minecraft:fire_aspect",
+      "max_level": 2,
+      "min_level": 2
+    }
+  ],
+  "items": [
+    "nomi_enchanting:enchantment_template"
+  ],
+  "model": "nomi_enchanting:templates/minecraft_fire_aspect_2",
+  "priority": 2
+}

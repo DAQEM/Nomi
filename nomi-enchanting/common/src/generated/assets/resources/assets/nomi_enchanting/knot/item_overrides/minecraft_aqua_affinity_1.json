@@ -1,0 +1,14 @@
+{
+  "conditions": [
+    {
+      "type": "knot:stored_enchantment",
+      "enchantment": "minecraft:aqua_affinity",
+      "max_level": 1
+    }
+  ],
+  "items": [
+    "nomi_enchanting:enchantment_template"
+  ],
+  "model": "nomi_enchanting:templates/minecraft_aqua_affinity_1",
+  "priority": 1
+}

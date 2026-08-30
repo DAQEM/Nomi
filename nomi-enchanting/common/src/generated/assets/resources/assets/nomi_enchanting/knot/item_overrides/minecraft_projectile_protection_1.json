@@ -1,0 +1,14 @@
+{
+  "conditions": [
+    {
+      "type": "knot:stored_enchantment",
+      "enchantment": "minecraft:projectile_protection",
+      "max_level": 1
+    }
+  ],
+  "items": [
+    "nomi_enchanting:enchantment_template"
+  ],
+  "model": "nomi_enchanting:templates/minecraft_projectile_protection_1",
+  "priority": 1
+}

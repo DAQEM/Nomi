@@ -10,8 +10,17 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 public class DataGenerators {
 
     @SubscribeEvent
-    public static void gatherData(GatherDataEvent.Client event) {
+    public static void gatherServerData(GatherDataEvent.Server event) {
         event.createDatapackRegistryObjects(new RegistrySetBuilder());
         event.createProvider(ModRecipeProvider.Runner::new);
+    }
+
+    @SubscribeEvent
+    public static void gatherClientData(GatherDataEvent.Client event) {
+        var packOutput = event.getGenerator().getPackOutput();
+        var lookupProvider = event.getLookupProvider();
+
+        event.addProvider(new ModItemModelProvider(packOutput, lookupProvider));
+        event.addProvider(new ModItemOverrideProvider(packOutput, lookupProvider));
     }
 }
